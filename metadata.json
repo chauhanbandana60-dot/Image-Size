@@ -1,0 +1,6 @@
+{
+  "name": "Image Size – Resize & Convert Images Online",
+  "description": "Fast, simple, and 100% private browser-based image resizer and format converter. Resize dimensions, convert JPG/PNG/WebP, compress to target file size, and download instantly.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
